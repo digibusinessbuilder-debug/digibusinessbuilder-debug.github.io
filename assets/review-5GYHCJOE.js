@@ -1,0 +1,1 @@
+var e=`This is a review copy of the website, so forms are switched off. Nothing was sent.`;export{e as t};
